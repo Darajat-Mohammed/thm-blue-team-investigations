@@ -4,7 +4,7 @@
 **Platform:** [TryHackMe](https://tryhackme.com/)
 **Module:** Windows Basics
 **Focus:** Navigating the Windows 10/Server GUI, managing files, applications, and utilizing native security tools.
-**Companion article:** https://darajat.hashnode.dev/windows-basics
+**Companion article:** [hashnode]https://darajat.hashnode.dev/windows-basics
 
 > **Series note:** This is Room 06 of an ongoing TryHackMe Room Walkthroughs series. Each entry documents method and understanding, not flags or quiz answers, so the rooms keep their learning value for other beginners.
 
