@@ -4,7 +4,7 @@
 **Platform:** [TryHackMe](https://tryhackme.com/)
 **Module:** Windows Basics
 **Focus:** Navigating the Windows 10/Server GUI, managing files, applications, and utilizing native security tools.
-**Companion article:** [Hashnode, add link after publishing]
+**Companion article:** https://darajat.hashnode.dev/windows-basics
 
 > **Series note:** This is Room 06 of an ongoing TryHackMe Room Walkthroughs series. Each entry documents method and understanding, not flags or quiz answers, so the rooms keep their learning value for other beginners.
 
@@ -106,6 +106,6 @@ I performed a custom security scan on a specific folder to detect threats. I als
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link to be added after publishing.*
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/windows-basics.*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
