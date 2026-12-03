@@ -136,6 +136,6 @@ I continued investigating the virtual machine. I checked the device types, navig
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/operating-systems-introduction *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/operating-systems-introduction*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
