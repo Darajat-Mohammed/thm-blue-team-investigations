@@ -4,7 +4,7 @@
 **Platform:** [TryHackMe](https://tryhackme.com/)
 **Module:** Data Representation
 **Focus:** How computers represent colors, numbers, and data using Binary, Hexadecimal, and Octal systems.
-**Companion article:** [Hashnode, add link after publishing](https://darajat.hashnode.dev/data-representation)
+**Companion article:** [Hashnode](https://darajat.hashnode.dev/data-representation)
 
 > **Series note:** This is Room 07 of an ongoing TryHackMe Room Walkthroughs series. Each entry documents method and understanding, not flags or quiz answers, so the rooms keep their learning value for other beginners.
 
