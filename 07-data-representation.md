@@ -106,6 +106,6 @@ Uses digits 0-7. Groups binary into sets of 3 bits.
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/data-representation *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/data-representation*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
