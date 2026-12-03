@@ -155,6 +155,6 @@ The three questions applied to every part and every step.
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/computer-fundamentals *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/computer-fundamentals*
 
 *Until then, keep exploring, keep experimenting, keep learning.*
