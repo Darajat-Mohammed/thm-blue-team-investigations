@@ -152,6 +152,6 @@ Linux uses special characters to chain commands together and direct where the ou
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/linux-fundamentals-learning-to-speak-the-machine-s-language *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/linux-fundamentals-learning-to-speak-the-machine-s-language*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
