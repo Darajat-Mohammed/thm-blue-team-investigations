@@ -106,6 +106,6 @@ I performed a custom security scan on a specific folder to detect threats. I als
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/windows-basics *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/windows-basics*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
