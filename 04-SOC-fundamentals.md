@@ -144,6 +144,6 @@ Using the SIEM solution, I investigated the associated logs and answered the 5 W
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/soc-fundamentals *
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link: https://darajat.hashnode.dev/soc-fundamentals*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
