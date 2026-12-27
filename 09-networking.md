@@ -4,7 +4,7 @@
 **Platform:** [TryHackMe](https://tryhackme.com/)
 **Module:** Networking
 **Focus:** Understanding network types, identifying devices via IP and MAC addresses, and using the Ping utility.
-**Companion article:** [Hashnode, add link after publishing]
+**Companion article:** [Hashnode, add link after publishing](https://darajat.hashnode.dev/networking-how-the-internet-actually-finds-you)
 
 > **Series note:** This is Room 09 of an ongoing TryHackMe Room Walkthroughs series. Each entry documents method and understanding, not flags or quiz answers, so the rooms keep their learning value for other beginners.
 
@@ -103,6 +103,6 @@ It sends an "echo request" and waits for an "echo reply". We ran pings against l
 
 ---
 
-*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode, link to be added after publishing.*
+*Part of the TryHackMe Room Walkthroughs series. Companion article on Hashnode,[link](https://darajat.hashnode.dev/networking-how-the-internet-actually-finds-you)*
 
 *Until then, keep exploring, keep experimenting, and keep learning.*
